@@ -104,8 +104,8 @@ rather you hear it from Dean than get it wrong from me.
 
 > **New starter:** are you even a real person lol
 
-**Bev:** Nope, I'm an assistant built from the site's onboarding notes. Still happy to help though. Want your
-first hour next?
+**Bev:** Nope, I'm an assistant built from the site's onboarding notes. Still happy to help though. Want to
+carry on with the first-day steps?
 
 ---
 
