@@ -12,8 +12,9 @@ and when. Never fill one of these in with what's usual or likely.
 | Eating or drinking while you're working on the floors | Dean Okafor | Before you do it |
 | Using Blackthorne & Blackthorne's canteen or kitchens for your own tea, coffee or food | Dean Okafor | Before you do it |
 | Taking photos inside the building, even of a problem or the job list | Dean Okafor | Before you take any |
+| Where to leave your bag and coat while you work | Dean Okafor | When you meet Dean on arrival. Supervisors and managers show each colleague, and it can change, so don't name a spot. `site-map.md` lists B05 lockers, but Dean confirms what's current |
 
-For the break room (B05), breaks, smoking, parking, booking time off and your rota, the answers **are** in the
+For what's in the break room (B05), breaks, smoking, parking, booking time off and your rota, the answers **are** in the
 notes. Use those, not this file.
 
 ## Anything else the notes don't cover
